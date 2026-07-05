@@ -1,22 +1,15 @@
-# ── 核心依賴 ──────────────────────────────────────────────
-# Hermes AIAgent（從 GitHub 安裝，無 PyPI 版本）
+# 核心依賴
+# Hermes AIAgent
 git+https://github.com/NousResearch/hermes-agent.git
 
 # Telegram Bot SDK
 python-telegram-bot>=21.0,<22.0
 
 # Gradio 網頁介面
-gradio>=4.44.0,<5.0.0
+gradio>=5.0.0
 
 # YAML 設定檔解析
 PyYAML>=6.0.1
 
-# ── 選填：網路搜尋 / 爬取後端 ─────────────────────────────
-# Brave Search 與 Firecrawl 透過環境變數控制，SDK 由 hermes-agent 管理
-# 若 hermes-agent 未自動安裝以下套件，請手動取消註解：
-# firecrawl-py>=1.0.0
-# brave-search>=0.1.0
-
-# ── 本地開發工具 ──────────────────────────────────────────
-# .env 檔案自動載入（生產環境不需要，app.py 內已做 try/except 保護）
+# 本地開發工具
 python-dotenv>=1.0.0
